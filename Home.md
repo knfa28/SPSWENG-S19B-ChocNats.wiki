@@ -1,7 +1,7 @@
 #Welcome to the ChocNats Wiki!
 
 The members of CHOCNATS(lol) are:  
-* [PM/ANA] : Mendaros,
+* [PM/ANA] : Mendaros
 * [ANA]: Acorda, Estioko, Caingles
 * [DEV]: Aquino, Enomoto, Matias
 * [QA]: Dionio, Choa, Susada
